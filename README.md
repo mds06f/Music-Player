@@ -1,4 +1,4 @@
-##🎵 Music Player Web App
+#🎵 Music Player Web App
 
 A simple and stylish Music Player built using HTML and CSS, featuring album/artist images of popular celebrities like Katy Perry, Coldplay, Adele, Billie Eilish, and more.
 This project focuses on front-end design, layout, and visual presentation.
