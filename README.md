@@ -45,5 +45,7 @@ Music-Player/
 - Madhurima Das
 - GitHub: https://github.com/mds06f
 
+---
+
 ## ⭐ If You Like This Project
 Don’t forget to star ⭐ the repository — it really helps!
