@@ -31,4 +31,12 @@ It highlights artist cards, playlists, and a clean layout inspired by modern mus
 ---
 
 ## 📂 Project Structure
+Music-Player/
+│
+├── index.html
+├── playlist.html
+├── style.css
+├── playlist.css
+├── media.zip
+└── README.md
 
